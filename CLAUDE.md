@@ -36,7 +36,7 @@ Cliente (PWA) ──WhatsApp (wa.me)──▶ robô Anota AI ──▶ atendente
 | Criar pedido (PWA usa) | `POST https://n8n.fluxo-royale.com.br/webhook/gringo/pedido` |
 | Consultar status (PWA usa) | `GET https://n8n.fluxo-royale.com.br/webhook/gringo/status?id=<id>` |
 | Atualizar status (Painel usa) | `POST https://n8n.fluxo-royale.com.br/webhook/gringo/atualizar` (body: `{id, status, segredo}`) |
-| Segredo dos endpoints protegidos | `gringo-status-x7k9m3p2` — nos nós "Autorizado?" e "Painel Autorizado?" do workflow; **deve ser trocado antes do go-live** |
+| Segredo dos endpoints protegidos | **não vai no repositório** (o repo é público). Fica só no n8n, nos nós "Autorizado?" e "Painel Autorizado?" do workflow. O valor antigo foi publicado aqui por engano e **precisa ser trocado** antes de o painel ir para a equipe |
 | Data table no n8n | `gringo_pedidos` (id `VSTeWG0ZjHKI4SiB`) — colunas: pedidoId, status, cliente, telefone, total, resumo, payload |
 | WhatsApp da pizzaria (config.js) | `5518991666717` |
 | Statuses válidos | `recebido`, `preparando`, `saiu`, `entregue`, `cancelado` (o app ignora `cancelado` na timeline) |

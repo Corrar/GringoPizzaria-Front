@@ -197,7 +197,7 @@ pedidos guardados na data table `gringo_pedidos`. Como funciona:
 | Atualizar status (usado pelo painel) | `POST .../webhook/gringo/atualizar` |
 
 O painel pede uma **senha** no primeiro acesso (o "segredo" que autoriza mudanças
-de status). O valor atual é `gringo-status-x7k9m3p2` — está definido nos nós
+de status). O valor **não fica no repositório**: está definido só nos nós
 "Autorizado?" e "Painel Autorizado?" do workflow; **troque-o antes de passar o
 painel para a equipe** e informe o novo valor só a quem opera os pedidos.
 Salve o link do painel na tela inicial do celular/tablet do balcão.
